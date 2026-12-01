@@ -100,4 +100,14 @@
     }
   }
 
+  // --- Protocols Section ---
+  if "protocols" in data and data.protocols.len() > 0 {
+    v(0.8em)
+    text(weight: "bold")[Published Protocols]
+    v(0.5em)
+    for entry in data.protocols {
+      format_publication_entry(entry, entry_type: "dataset")
+    }
+  }
+
 } // End main format function

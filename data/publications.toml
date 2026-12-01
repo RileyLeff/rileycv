@@ -100,6 +100,14 @@ doi = "10.1016/j.agrformet.2020.108163"
 journal = "Agricultural and Forest Meteorology"
 
 [[datasets]]
+title = "Coupled A/Ci/Q and chlorophyll fluorescence surfaces for Phragmites australis across a coastal marsh elevation gradient"
+authors = "Riley Leff, Acadia Conboy, and Keryn Gedan"
+year = "2026"
+link = "https://zenodo.org/doi/10.5281/zenodo.23785367"
+doi = "10.5281/zenodo.23785367"
+venue = "Zenodo"
+
+[[datasets]]
 title = "EXCHANGE Campaign 1: A Community-Driven Baseline Characterization of Soils, Sediments, and Water Across Coastal Gradients"
 authors = "Stephanie C. Pennington, Silver Alford, Michael P. Back, Vanessa Bailey, Andy Baldwin, Jade Bolinger, Madison Bowe, Maxim I. Boyanov, Jacob A. Cianci-Gaskill, Nathan A. Conroy, Matthew J. Cooper, Donnie Day, Alex Demeo, Kyle Derby, Derek Detweiler, Suzanne Devres-Zimmerman, Erin Eberhard, Keryn Gedan, LeeAnn Haaf, Khadijah K. Homolka, Erin Johnson, Kenneth M. Kemner, Aliya Khan, Matthew Kirwan, Payton Kittaka, Erika Koontz, Adam Langley, Riley Leff, Scott Lerberg, Allison M. Lewis, Sairah Malkin, Amy M. Marcarelli, Steven E. McMurray, Tyler Messerschmidt, Taylor C. Michael, Holly A. Michael, Elizabeth C. Minor, Brian Moye, Thomas J. Mozdzer, Scott Neubauer, Cooper G. Norris, Edward J. O'Loughlin, Opal Otenburg, Andrea Pain, Kaizad F. Patel, Michael Philben, Evan Phillips, Dannielle Pratt, Peter Regier, Jesse Alan Roebuck Jr., Lauren Sage, Daniel Sandborn, Stacy Smith, Alex Smith, Samina Soin-Voshell, Bongkeun Song, Amanda Sprague-Getsy, Kari St. Laurent, Lorie Staver, Alice Stearns, Lucie Stetten, Rebecca Swerida, Ethan J. Theuerkauf, Katherine Tully, Rodrigo Vargas, Nicholas D. Ward, Elizabeth Watson, Coreen Weilminster, and Allison N. Myers-Pigg"
 year = "2023"
@@ -122,3 +130,11 @@ year = "2021"
 link = "https://www.osti.gov/servlets/purl/1810164/"
 doi = "10.15486/NGT/1810164"
 venue = "Next-Generation Ecosystem Experiments Tropics; Pacific Northwest National Laboratory"
+
+[[protocols]]
+title = "An Automated Photosynthetic Characterization Method With Fluorescence"
+authors = "Riley Leff, Acadia Conboy, and Keryn Gedan"
+year = "2026"
+link = "https://www.protocols.io/view/an-automated-photosynthetic-characterization-metho-m6gp8em98lzp/v1"
+doi = "10.17504/protocols.io.m6gp8em98lzp/v1"
+venue = "protocols.io"
