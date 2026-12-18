@@ -25,6 +25,7 @@ examples = [
 [[group]]
 name = "AI & Research Computing"
 examples = [
+  { text = "Brainfreeze — Set a world record for lossless compression of enwik9, compressing 1 GB of Wikipedia to 88.87 MB on a single CPU core with <10 GiB RAM and just 3.22 MB of packed neural network weights. [Link]", link = "https://github.com/RileyLeff/cmix-neif-brainfreeze" },
   { text = "quadrat: causal ecosystem simulator for benchmarking ecological reasoning in LLM agents, with Docker-sandboxed agent evaluation (Python). Code available on request." },
   { text = "gwu-hpc-mcp: lets AI agents use GWU's Pegasus cluster through the researcher's own authenticated connection, with 2FA kept in the researcher's hands (Rust). [Link]", link = "https://github.com/RileyLeff/gwu-hpc-mcp" },
 ]

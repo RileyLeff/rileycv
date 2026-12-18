@@ -11,7 +11,7 @@
 )
 
 #set par(
-  leading: 0.65em,
+  leading: 0.6em,
   spacing: 0.5em
 )
 
@@ -32,7 +32,7 @@
     is_list: true
   ),
   ( // Awards Section - NEW ENTRY
-    title: "Awards",
+    title: "Awards & Distinctions",
     data_file: "data/awards.toml",
     data_format: "toml",
     data_key: "entry",

@@ -1,6 +1,14 @@
 # data/awards.toml
 
 [[entry]]
+name = "World Record, Large Text Compression Benchmark"
+organization = "Hutter Prize submission under evaluation"
+dates = "2026"
+links = [
+  { text = "Large Text Compression Benchmark", url = "https://mattmahoney.net/dc/text.html#0888" },
+]
+
+[[entry]]
 name = "Claude Campus Ambassador"
 organization = "Anthropic"
 dates = "2026"

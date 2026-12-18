@@ -3,7 +3,7 @@
 
 // Helper function to format a single presentation entry
 #let format_presentation_entry(entry) = {
-  block(below: 0.8em, {
+  block(breakable: false, below: 0.75em, {
     // Presentation Title
     text(weight: "bold")[#entry.title]
     parbreak() // Ensure event/date is on a new line
